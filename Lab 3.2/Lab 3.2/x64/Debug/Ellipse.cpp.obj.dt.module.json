@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Lab 3.2\\x64\\Debug\\Ellipse.obj",
+            "outputs": [
+                "Lab 3.2\\x64\\Debug\\Ellipse.cpp.obj.dt.module.json",
+                "Lab 3.2\\x64\\Debug\\Ellipse.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
